@@ -1,9 +1,10 @@
-import React from 'react'
-
-function Heading() {
+import About from "./About"
+function Heading(props) {
+ 
   return (
     <>
-    <h1> Hi, This is Heading file</h1>
+    <h2> This is Heading.jsx File heading</h2>
+    <About title={props.title} content={props.content}/>
     </>
  
   )
